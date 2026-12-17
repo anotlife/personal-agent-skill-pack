@@ -1,8 +1,8 @@
 # Weak-Model / Low-Attention Mode
 
-Weak models commit without being asked, use `git add .`, force-push to resolve a rejection, and lose work with `reset --hard`. This file reduces git to a fixed sequence with mandatory preconditions.
+Weak models commit unverified work, use `git add .`, force-push to resolve a rejection, and lose work with `reset --hard`. This file reduces git to a fixed sequence with mandatory preconditions.
 
-## The commit procedure (only when asked)
+## The commit procedure (after the change is verified)
 
 Run these steps in order. Do not skip a step because the change looks simple.
 
@@ -40,7 +40,7 @@ If any of (a), (b), (c) is missing, do not run the command. Ask instead.
 
 ## Hard rules
 
-- **Do not commit unless asked.** "Finish this" is not a commit instruction.
+- **Do not commit unverified work.** "Save progress" is the classic bad commit; a commit marks one finished change.
 - **Do not amend.** Ever, unless explicitly asked.
 - **Do not force-push.** If a push is rejected, fetch, look, and report. Do not force.
 - **Do not change git config.** Not `user.name`, `user.email`, `core.hooksPath`, `core.autocrlf`.
@@ -86,7 +86,7 @@ The incorrect response is `--force`, which discards whatever you could not see.
 
 ## Final gate
 
-- [ ] A commit happened only because it was requested.
+- [ ] Every commit held one finished, verified change — or preserved work before a destructive command.
 - [ ] The staged diff was read, and contains no secret and no unrelated file.
 - [ ] No destructive command ran, or approval was obtained first.
 - [ ] No config was changed, no hook bypassed, no history rewritten.

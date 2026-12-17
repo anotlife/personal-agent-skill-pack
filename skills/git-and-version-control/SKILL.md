@@ -16,7 +16,7 @@ description: Use when committing, branching, staging, pushing, opening pull requ
 
 ## Non-negotiables
 
-- **Do not commit unless the user asks.** Completing work is not the same as being asked to commit it. "Wrap this up as a PR" is not a commit instruction.
+- **Commit finished work without asking; ask before anything shared.** A verified change ends with a commit — history is the rollback mechanism, and uncommitted work is what the next edit or a stray `reset --hard` destroys. Mid-change checkpoints stay uncommitted: a commit marks one finished, verified change — except a preservation commit to a scratch branch before a destructive command (`safe-git-operations.md`). `push` beyond what a requested PR requires, force-push, history rewrites, and branch deletion still need an explicit request.
 - **Never run destructive git commands without explicit approval**: `reset --hard`, `checkout --`, `clean -fd`, `push --force`, `branch -D`, `rebase` of shared history.
 - **Never bypass a hook or check.** Not `--no-verify`, not `--force`. If a hook fails, fix the cause.
 - **Never modify git configuration.** Not user name, email, hooks path, or settings.
@@ -39,7 +39,7 @@ After a commit, confirm it succeeded (`git status`, or the log line). Name the c
 
 ## Final gate
 
-- The commit was requested.
+- The commit holds one finished, verified change and only the files it required.
 - No destructive command ran without approval.
 - `git status` was checked before anything that discards work.
 - The staged diff was read, and contains no secret and no unrelated file.

@@ -2,9 +2,7 @@
 
 ## When to commit
 
-**Only when asked.** Completing work is not an instruction to commit it. "Wrap up this PR", "tidy this", and "let me see the diff" are not commit instructions.
-
-Explicit triggers: "commit this", "make a commit", "commit the change", "save this to git". Ambiguous phrasing leans toward not committing and asking.
+**When the change is finished and verified.** Completing work means committing it: history is the rollback mechanism, and uncommitted work is what a later edit or a stray `reset --hard` destroys. Do not commit half-finished work to "save progress" — a commit marks one logical change, and a checkpoint mid-change makes the rollback point ambiguous. Ask first for an unusual commit: on a branch you were not asked to work on, outside the task's paths, or in a repository whose instruction file forbids agent commits.
 
 ## Before committing
 
@@ -70,7 +68,7 @@ Include the short hash and the subject: "Committed `a1b2c3d`: 'Fix TTL unit mism
 
 ## Checklist
 
-- [ ] The commit was requested.
+- [ ] The change was finished and verified before committing.
 - [ ] I read `git status`, the diff, the staged diff, and recent log style.
 - [ ] The message matches the repo's convention and explains why.
 - [ ] One logical change, no unrelated files.
