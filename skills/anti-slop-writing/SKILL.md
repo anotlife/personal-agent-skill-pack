@@ -7,13 +7,19 @@ description: Use when drafting or rewriting prose, reports, explanations, essays
 
 ## Progressive loading
 
-1. Apply the compact principles below.
-2. Read `references/slop-patterns.md` when the draft has obvious AI-like habits.
-3. Read `references/rewrite-method.md` when performing a substantial rewrite.
-4. Read `references/formatting-and-structure.md` when the shape of the document — headings, lists, paragraphs, length — is part of the problem.
-5. Read `references/academic-register.md` for coursework, reports, or technical writing.
-6. Read `references/voice-and-specificity.md` when the goal is a natural personal style.
-7. Weak model: read `references/weak-model-mode.md` first.
+Apply the compact principles below first. Then read whatever the draft needs; each reference is short.
+
+| Situation | Read |
+|---|---|
+| The draft shows obvious AI-like habits | `references/slop-patterns.md` |
+| Performing a substantial rewrite | `references/rewrite-method.md` |
+| Shape is part of the problem — headings, lists, paragraphs, length | `references/formatting-and-structure.md` |
+| Coursework, reports, or technical writing | `references/academic-register.md` |
+| The goal is a natural personal style | `references/voice-and-specificity.md` |
+
+Default routing: writing something new → `formatting-and-structure.md` first, then the register file; anything the user will submit → `academic-register.md` as well.
+
+`slop-patterns.md` is a catalogue of failure modes, not a banned-word list. Slop is a property of the sentence's information content, not its vocabulary. A precise sentence containing the word "delve" is fine; a vague sentence in plain words is still slop.
 
 ## Core rules
 

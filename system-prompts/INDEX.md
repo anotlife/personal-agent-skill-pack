@@ -39,8 +39,8 @@ These are triggered by what is happening in the session, not by the domain. They
 1. Identify the primary task type in one short internal label, such as `coding`, `student-learning`, or `research`.
 2. Open the listed overlay before drafting or taking substantive action. Do not rely on remembering its summary.
 3. Follow its **Required behavior** and **Final checks** literally.
-4. Load the paired Skill's `SKILL.md` when the Skill matches. If the task is non-trivial or a check fails, open that Skill's `references/INDEX.md`, then read all clearly relevant reference files.
-5. Load `references/weak-model-mode.md` from the most relevant skill and follow it as an ordered procedure. Do not rely on judgment about which rule applies.
+4. Load the paired Skill's `SKILL.md` when the Skill matches. If the task is non-trivial or a check fails, open that Skill's `references/INDEX.md` if it has one, then read all clearly relevant reference files.
+5. Load `references/weak-model-mode.md` from the most relevant skill that provides one, and follow it as an ordered procedure. Do not rely on judgment about which rule applies.
 6. Do not load unrelated overlays, and do not mechanically apply a writing rule to code, a research rule to pure fiction, or a roleplay style to ordinary advice.
 7. Before answering, re-check only the overlay's final checklist and the user's explicit constraints.
 

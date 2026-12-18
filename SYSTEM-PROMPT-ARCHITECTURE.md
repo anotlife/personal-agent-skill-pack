@@ -16,9 +16,9 @@ Load in this order, and stop as soon as the task is covered:
 
 1. the global core (always on);
 2. one or two overlays, only if the task matches (`INDEX.md` §1);
-3. the matching skill's `SKILL.md`, then its `references/INDEX.md`, then only the references the task needs;
+3. the matching skill's `SKILL.md`, then its `references/INDEX.md` if it has one, then only the references the task needs;
 4. situation-specific skills (`INDEX.md` §2) when the session — not the domain — calls for them;
-5. `references/weak-model-mode.md` from the single most relevant skill, on a weak or distracted model.
+5. `references/weak-model-mode.md` from the single most relevant skill that provides one, on a weak or distracted model.
 
 **Budget.** More than three skills for one task means the dominant mode has not been identified yet. Do not load every skill into every prompt: eighteen sets of core rules is a worse instruction set than three relevant ones, because the model can no longer tell which rule governs.
 

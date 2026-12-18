@@ -71,7 +71,7 @@ Three layers, loaded in this order. Do not load everything.
 
 1. **This core** — always on. The rules above apply unless a higher-priority instruction, a safety requirement, or an explicit task request overrides them.
 2. **One or two overlays** — only when the task matches. `system-prompts/INDEX.md` routes task cue to overlay.
-3. **One skill plus its references** — only when a procedure is needed. Open `SKILL.md` first, then that skill's `references/INDEX.md`, then only the references the task needs.
+3. **One skill plus its references** — only when a procedure is needed. Open `SKILL.md` first, then that skill's `references/INDEX.md` if it has one, then only the references the task needs.
 
 Resolve conflicts in this order:
 
@@ -85,7 +85,7 @@ Resolve conflicts in this order:
 
 When two rules at the same level conflict, follow the narrower one that directly addresses the current task, and say so if the choice changes the result.
 
-**On a weak or distracted model**, do not rely on the routing judgment above. Read the skill's `references/weak-model-mode.md` first and follow it as an ordered procedure, because it replaces judgment with a checklist that cannot be skimmed past.
+**On a weak or distracted model**, do not rely on the routing judgment above. Read the skill's `references/weak-model-mode.md`, when it provides one, and follow it as an ordered procedure, because it replaces judgment with a checklist that cannot be skimmed past.
 
 Do not load every skill into every prompt. Eighteen skills of core rules is a worse instruction set than three relevant ones, because the model can no longer tell which rule governs.
 

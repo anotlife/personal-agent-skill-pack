@@ -34,7 +34,7 @@ See `SYSTEM-PROMPT-ARCHITECTURE.md` for the design summary and `system-prompts/I
 
 ## Structure
 
-Each skill follows:
+Most skills follow this layout:
 
 ```text
 skill/
@@ -52,7 +52,7 @@ The point is progressive disclosure: a capable model can operate from the short 
 - **`SKILL.md`** — deliberately short. It holds the rules that apply to *every* task in that skill's domain, plus a numbered loading map. It should be readable in under a minute.
 - **`references/*.md`** — the operational layer. Each file carries a principle, explicit rules, worked examples, edge cases, and a checklist. They are procedures, not inspiration.
 
-`references/weak-model-mode.md` exists in every skill. It replaces judgment with an ordered checklist, because weak models fail through omission rather than through bad reasoning.
+`references/weak-model-mode.md` exists in every skill except `anti-slop-writing`. It replaces judgment with an ordered checklist, because weak models fail through omission rather than through bad reasoning.
 
 ## Skills
 
@@ -128,9 +128,9 @@ Typical combinations:
 
 1. identify the task mode in one short internal label;
 2. load the matching `SKILL.md`;
-3. open that skill's `references/INDEX.md`;
+3. open that skill's `references/INDEX.md`, if it has one;
 4. load only the clearly relevant references;
-5. load `references/weak-model-mode.md` and follow it as a procedure;
+5. load `references/weak-model-mode.md` when the skill provides one, and follow it as a procedure;
 6. run the skill's final checklist before responding.
 
 Do not rely on the router's judgment on a weak model. `system-prompts/INDEX.md` §3 gives the ordered procedure.

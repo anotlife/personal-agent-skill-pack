@@ -8,7 +8,7 @@
 | tool-and-file-discipline | files / tools | project-instructions, inspect-before-edit, tool-selection-and-parallelism, file-hygiene, context-efficiency, weak-model-mode |
 | research-and-citations | research | search-routing, clarifying-questions, source-quality-and-triangulation, citation-audit, recency-and-conflict, copyright-and-quoting, weak-model-mode |
 | academic-report | school / lab writing | evidence-ledger, section-playbook, quantitative-reporting, uncertainty-and-causality, citation-integrity, reproducibility, weak-model-mode |
-| anti-slop-writing | prose quality | slop-patterns, rewrite-method, formatting-and-structure, academic-register, voice-and-specificity, weak-model-mode |
+| anti-slop-writing | prose quality | slop-patterns, rewrite-method, formatting-and-structure, academic-register, voice-and-specificity |
 | argument-audit | reasoning | claim-map, inference-failures, causal-reasoning, recommendation-audit, weak-model-mode |
 | error-recovery | failed actions | failure-triage, retry-and-escalation, blocked-state, failure-report, weak-model-mode |
 | context-and-memory | prior context | memory-vs-inference, staleness-and-currentness, missing-context, memory-writing, context-window-management, privacy-and-scope, weak-model-mode |
@@ -39,7 +39,7 @@ See `system-prompts/PLACEMENT-RUBRIC.md` for why these layers differ, and `syste
 
 ## Loading policy
 
-`SKILL.md` is intentionally short. Use `references/INDEX.md` to route into detailed rules. Load only what the current task needs; use `weak-model-mode.md` when attention or instruction-following is unreliable.
+`SKILL.md` is intentionally short. Use `references/INDEX.md`, when the skill has one, to route into detailed rules. Load only what the current task needs; use `weak-model-mode.md` when attention or instruction-following is unreliable.
 
 ## Routing by task
 
